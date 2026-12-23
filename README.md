@@ -1,7 +1,7 @@
 # <img src="icon.png" alt="SNAPBATTLES logo" width="48"> SNAPBATTLES
 Version: 0.18.1  
 Author: notazurerl  
-Download: https://github.com/azurepagegd/Snapbattles/releases/tag/latest  
+Download: https://github.com/azurepagegd/Snapbattles/releases/tag/upload2
 Source: https://github.com/azurepagegd/Snapbattles/  
 What it changes: Adds a first-person combat mode with throwable SD cards, marbles and magnets, fist fighting, health, new movement and multiplayer fights
 
