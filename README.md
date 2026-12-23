@@ -1,4 +1,4 @@
-# <img src="data/gdpatch/mods/sdshuriken/icon.png" alt="SNAPBATTLES logo" width="48"> SNAPBATTLES
+# <img src="icon.png" alt="SNAPBATTLES logo" width="48"> SNAPBATTLES
 
 Version: 0.17.4  
 Author: notazurerl  
